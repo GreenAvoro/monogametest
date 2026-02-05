@@ -1,0 +1,4 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"c:/Users/MyPC/development/delete_project/delete/Content/images/atlas-definition.xml","c:\Users\MyPC\development\delete_project\delete\Content\bin\DesktopGL\Content\images/atlas-definition.xml","CopyItem","File",916,916,0.0012757
+"c:/Users/MyPC/development/delete_project/delete/Content/images/atlas.png","c:/Users/MyPC/development/delete_project/delete/Content/bin/DesktopGL/Content/images/atlas.xnb","TextureProcessor","Texture2DContent",590,16469,0.0789557
+"c:/Users/MyPC/development/delete_project/delete/Content/images/logo.png","c:/Users/MyPC/development/delete_project/delete/Content/bin/DesktopGL/Content/images/logo.xnb","TextureProcessor","Texture2DContent",16734,311381,0.0913408
